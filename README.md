@@ -4,6 +4,8 @@
 
 Content Pilot is a self-contained HTML file. It runs entirely in the browser, stores settings locally, and calls the AI provider of your choice with your own API key. It is built to be dropped into a Framer site as an HTML embed, but it works as a standalone page too.
 
+**Open the tool:** [standalone page](https://joshuajackai.github.io/content-pilot/) or [on demanddesigner.com](https://demanddesigner.com/ai-content-pilot). You need your own API key from OpenAI, Anthropic or Google.
+
 ---
 
 ## Features
@@ -44,26 +46,6 @@ New to it? Open the **How to use** button in the header for a five-step walkthro
 API keys are stored in the browser and sent directly to the provider from the browser. This is fine for personal use on a trusted device. For shared or public deployments, route requests through a server-side proxy and use keys with spend limits. See [SECURITY.md](SECURITY.md) for the full picture.
 
 ---
-
-## Publish this repository to GitHub
-
-From inside this folder:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Content Pilot 1.0.0"
-git branch -M main
-# create an empty repo named content-pilot on GitHub first, then:
-git remote add origin https://github.com/<your-username>/content-pilot.git
-git push -u origin main
-```
-
-Prefer the GitHub CLI? After `git commit`, run:
-
-```bash
-gh repo create content-pilot --private --source=. --push
-```
 
 ## Deployment
 
